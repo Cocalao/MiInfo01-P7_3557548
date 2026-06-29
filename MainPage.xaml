@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ej01_3557548.MainPage"
+             Title="Mi Información">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="25">
+
+            <Frame
+                CornerRadius="30"
+                Padding="25"
+                HasShadow="True"
+                BackgroundColor="#E9D5FF">
+
+                <VerticalStackLayout
+                    Spacing="18"
+                    HorizontalOptions="Center">
+
+                    <Image
+                        Source="perfil.jpg"
+                        HeightRequest="170"
+                        WidthRequest="170"
+                        Aspect="AspectFill" />
+
+                    <Label
+                        Text="Eileen Nadina Henriquez"
+                        FontSize="28"
+                        FontAttributes="Bold"
+                        HorizontalTextAlignment="Center"
+                        TextColor="#3B0764"/>
+
+                    <BoxView
+                        HeightRequest="2"
+                        WidthRequest="250"
+                        Color="#9333EA"/>
+
+                    <Label
+                        Text="📍 Dirección"
+                        FontAttributes="Bold"
+                        FontSize="18"/>
+
+                    <Label
+                        Text="La Libertad, El Salvador"
+                        FontSize="17"/>
+
+                    <Label
+                        Text="📞 Teléfono"
+                        FontAttributes="Bold"
+                        FontSize="18"/>
+
+                    <Label
+                        Text="+503 7554-5604"
+                        FontSize="17"/>
+
+                    <Label
+                        Text="📧 Correo"
+                        FontAttributes="Bold"
+                        FontSize="18"/>
+
+                    <Label
+                        Text="eileenmirandahenriquez@gmail.com"
+                        FontSize="17"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+</ContentPage>
